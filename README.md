@@ -7,6 +7,7 @@ This project presents an **interactive Power BI dashboard** developed to analyze
 
 The dashboard provides insights into how different **product categories, outlet types, and outlet locations contribute to overall sales performance**.
 
+![Alt text](https://github.com/Bacha-kashif/Blinkit-Grocery-Sales-Analysis-Dashboard/blob/main/Blinkit%20Dashboard.png)
 ### Business Problem
 
 Retail companies need to understand:
